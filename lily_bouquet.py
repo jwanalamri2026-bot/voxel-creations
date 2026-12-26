@@ -1,4 +1,5 @@
-"""
+from voxelamming import Voxelamming
+v = Voxelamming()
 Voxel Lily Bouquet
 Created by Lenda Almalki (ليندا المالكي)
 Instagram: @LENDA_ALM   TikTok: @LOLIA_I
